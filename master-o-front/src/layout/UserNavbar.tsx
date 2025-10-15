@@ -12,7 +12,6 @@ const Navbar: React.FC = () => {
 
   const { user } = useAppSelector(selectAuth);
   const isAdmin = user?.role === "admin";
-  const isUser = user?.role === "user";
 
   const handleLogout = () => {
     dispatch(logout());
